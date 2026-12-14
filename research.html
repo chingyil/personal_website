@@ -48,7 +48,6 @@ Released   : 20081009
         </ul>
     </div>
 
-    <div id="contentColumn">		
     <!-- This is an entry, copy and paste it to create a new one -->      
     <h2>Training for low-precision ML inference</h2>
     <div class="divider"></div>
@@ -60,8 +59,8 @@ Released   : 20081009
         <iframe id="systolicFrame" src="systolic_array_animation.html?v=5" title="Systolic array animation" style="width:100%; height:900px; border:0; display:block;"></iframe>
     </div>
 
-    <button type="button" id="lowbitExperienceButton" class="collapsible">Related Experience</button>
-    <div id="lowbitExperienceContent" class="content" style="display: block">
+    <button type="button" id="systolicExperienceButton" class="collapsible">Related Experience</button>
+    <div id="systolicExperienceContent" class="content" style="display: block">
         <ul>
             <li><a href="https://arxiv.org/pdf/2508.20334">Systolic Array-based Architecture for Low-Bit Integerized Vision Transformers</a><img width=500px src="images/hpca2026.png" alt="Italian Trulli"><br></li>
             <li><a href="https://arxiv.org/pdf/2504.18547?">Low-Bit Integerization of Vision Transformers using Operand Reordering for Efficient Hardware</a><img width=500px src="images/mwscas2025.png" alt="Italian Trulli"><br></li>
@@ -69,15 +68,14 @@ Released   : 20081009
     </div>
 
 
-    <div id="contentColumn">		
     <!-- This is an entry, copy and paste it to create a new one -->      
     <h2>Hardware-aware Training for Analog Computing</h2>
     <div class="divider"></div>
     <br>
     <!-- <div class="divider"></div> -->
     Analog computing has its promising advantages in energy efficiency by computing over physic laws. Despite this advantage, non-idealities in hardware contribute systematic errors during inference and further reduce the accuracy. To maintain the hardware accuracy, these non-idealities need to be co-optimized with data loss together. One of my recent works focus on I-V non-linearity and retention errors in ReRAM, using range-shrunk sinh, variation-aware W-to-G mapping, and variation-induced loss, resulting less than 2% loss in small DNN models (MobileNet V3) and less than 1% loss in transformer models (DeiT-S, MobileBERT, and TinyBERT)<br><br>
-    <button type="button" id="lowbitExperienceButton" class="collapsible">Related Experience</button>
-    <div id="lowbitExperienceContent" class="content" style="display: block">
+    <button type="button" id="reramExperienceButton" class="collapsible">Related Experience</button>
+    <div id="reramExperienceContent" class="content" style="display: block">
         <ul>
             <li id="icrc2026">Presentation in ICRC 2026 <a href="https://docs.google.com/presentation/d/1hX0SzvsKKAzSMwrvDsV4L2tcJhqg5JO-0k_qjXLzsCU/edit?usp=sharing">[Slides link]</a><br></li>
             <li><a href="https://arxiv.org/abs/2606.17471">ReRAM-aware Model Finetuning addressing I-V Non-linearity and Retention Errors</a><img width=500px src="images/ReRAM_training.png" alt="Italian Trulli"><br></li>
@@ -145,7 +143,6 @@ Released   : 20081009
 
 
 <!-- This is an entry, copy and paste it to create a new one -->
-    </div>
 
   <div id="newsContainer" w3-include-html="news_header.html"></div>
   
