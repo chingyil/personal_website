@@ -68,6 +68,22 @@ Released   : 20081009
         </ul>
     </div>
 
+
+    <div id="contentColumn">		
+    <!-- This is an entry, copy and paste it to create a new one -->      
+    <h2>Hardware-aware Training for Analog Computing</h2>
+    <div class="divider"></div>
+    <br>
+    <!-- <div class="divider"></div> -->
+    Analog computing has its promising advantages in energy efficiency by computing over physic laws. Despite this advantage, non-idealities in hardware contribute systematic errors during inference and further reduce the accuracy. To maintain the hardware accuracy, these non-idealities need to be co-optimized with data loss together. One of my recent works focus on I-V non-linearity and retention errors in ReRAM, using range-shrunk sinh, variation-aware W-to-G mapping, and variation-induced loss, resulting less than 2% loss in small DNN models (MobileNet V3) and less than 1% loss in transformer models (DeiT-S, MobileBERT, and TinyBERT)<br><br>
+    <button type="button" id="lowbitExperienceButton" class="collapsible">Related Experience</button>
+    <div id="lowbitExperienceContent" class="content" style="display: block">
+        <ul>
+            <li id="icrc2026">Presentation in ICRC 2026 <a href="https://docs.google.com/presentation/d/1hX0SzvsKKAzSMwrvDsV4L2tcJhqg5JO-0k_qjXLzsCU/edit?usp=sharing">[Slides link]</a><br></li>
+            <li><a href="https://arxiv.org/abs/2606.17471">ReRAM-aware Model Finetuning addressing I-V Non-linearity and Retention Errors</a><img width=500px src="images/ReRAM_training.png" alt="Italian Trulli"><br></li>
+        </ul>
+    </div>
+
     <h2>Cell culture assay</h2>
     <div class="divider"></div>
     <br>
@@ -158,6 +174,26 @@ Released   : 20081009
     document.getElementById("lowbitExperienceContent").style.display = "block";  // Show the content
     document.getElementById("lowbitExperienceContent").style.maxHeight = document.getElementById("lowbitExperienceContent").scrollHeight + "0px"; // Cannot fix right now. Use 10x as an easy sol
 
+
+
+    // Open the collapsible section containing a URL fragment.
+    function openLinkedSection() {
+      if (!window.location.hash) return;
+      var target = document.getElementById(window.location.hash.slice(1));
+      if (!target) return;
+      var content = target.closest(".content");
+      if (content) {
+        var button = content.previousElementSibling;
+        if (button && button.classList.contains("collapsible")) {
+          button.classList.add("active");
+          content.style.display = "block";
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      }
+      target.scrollIntoView({block: "center"});
+    }
+    window.addEventListener("load", openLinkedSection);
+    window.addEventListener("hashchange", openLinkedSection);
 
     // Keep the animation iframe sized to its content, and keep the collapsible block (if open) tall enough
     window.addEventListener("message", function(e) {
